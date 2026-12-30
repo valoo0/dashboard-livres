@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora&family=DM+Sans&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+<nav>
+    <img class="avatar" src="images/avatar.jpg" alt="Mon profil">
+    <a href="#" class="actif" title="Accueil"><i data-lucide="layout-grid"></i></a>
+    <a href="#" title="Calendrier"><i data-lucide="calendar"></i></a>
+    <a href="#" title="Bibliothèque"><i data-lucide="book-open"></i></a>
+    <a href="#" title="Favoris"><i data-lucide="heart"></i></a>
+    <a href="#" title="Réglages"><i data-lucide="settings"></i></a>
+    <a href="#" class="aide" title="Aide"><i data-lucide="circle-help"></i></a>
+</nav>
+<main>
+    <header>
+        <h1>Good Morning, Valentine</h1>
+        <input type="search" placeholder="Search books">
+    </header>
+
+    <a href="#">&lt; Return to library</a>
+
+    <section class="livre-en-cours">
+        <img src="images/livre1.jpeg" alt="Couverture de The Pumpkin Spice Café">
+        <div>
+           <p>Dream Harbor #1</p>
+           <h2>The Pumpkin Spice Café</h2>
+        <div class="autrice">
+        <img src="images/autrice.webp" alt="Photo de Laurie Gilmore">
+        <span>Laurie Gilmore</span>
+        <span class="note">★ 3.5</span>
+        </div>
+
+        <p class="resume">When Jeanie’s aunt gifts her the beloved Pumpkin Spice Café in the small town of Dream Harbor, Jeanie jumps at the chance for a fresh start away from her very dull desk job. Logan is a local farmer who avoids Dream Harbor’s gossip at all costs. But Jeanie’s arrival disrupts Logan’s routine and he wants nothing to do with the irritatingly upbeat new girl, except that he finds himself inexplicably drawn to her.</p>
+           <button>Continue Reading</button>
+        </div>
+ </section>
+
+    <section class="top-picks">
+        <header>
+            <h2>Top Picks for you</h2>
+            <a href="#">Browse more &gt</a>
+        </header>
+       
+        <div class="rangee">
+            <article class="livre">
+                <img src="images/livre2.jpg" alt="Couverture de The Cinnamon Bun Book Store">
+                <h3>The Cinnamon Bun Book Store</h3>
+                <p>Laurie Gilmore ★ 3.6</p>
+            </article>
+            <article class="livre">
+                <img src="images/livre3.jpg" alt="Couverture de The Christmas Tree Farm">
+                <h3>The Christmas Tree Farm</h3>
+                <p>Laurie Gilmore ★ 3.8</p>
+            </article>
+            <article class="livre">
+                <img src="images/livre4.jpg" alt="Couverture de The Ginger Bread Bakery">
+                <h3>The Ginger Bread Bakery</h3>
+                <p>Laurie Gilmore ★ 4.5</p>
+            </article>
+            <article class="livre">
+                <img src="images/livre5.jpg" alt="Couverture de The Very Secret Society of Irregular Witches">
+                <h3>The Very Secret Society of Irregular Witches</h3>
+                <p>Sangu Mandanna ★ 4</p>
+            </article>
+        </div>
+
+
+    </section>
+
+ </main>
+
+<aside>
+    <div class="cloche">
+    <i data-lucide="bell"></i>
+</div>
+
+    <h2>Reading schedule</h2>
+    <div class="calendrier">
+        <div class="mois">
+            <button id="precedent">&lt;</button>
+            <span id="titre-mois"></span>
+            <button id="suivant">&gt;</button>
+        </div>
+        <div class="grille semaine">
+        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+    </div>
+    <div class="grille" id="jours"></div>
+</div>
+
+<h2>Group reads</h2>
+
+<div class="groupe">
+    <img src="images/livre6.jpg" alt="Couverture de House of Flame and Shadow">
+    <div>
+        <p>Crescent City #3</p>
+        <h3>House of Flame and Shadow</h3>
+        <p class="petit"><img src="images/maas.jpg" alt=""> Sarah J. Maas</p>
+        <p>6 people</p>
+        <button>Update Progress</button>
+    </div>
+</div>
+
+<div class="lecteur">
+    <p class="petit">
+        <img src="images/alexis.jpg" alt=""> Alexis Crawford
+        <span>663/848 pages</span>
+    </p>
+    <div class="barre"><div style="width: 78%"></div></div>
+</div>
+
+<div class="lecteur">
+    <p class="petit">
+        <img src="images/dean.jpg" alt=""> Dean Redmond
+        <span>247/848 pages</span>
+    </p>
+    <div class="barre"><div style="width: 29%"></div></div>
+</div>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script>lucide.createIcons();</script>
+<script src="script.js"></script>
+</body>
+</html>

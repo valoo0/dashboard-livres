@@ -1,0 +1,310 @@
+body {
+    margin: 0;
+    background: #d5ccbd;
+}
+
+.app {
+    display: grid;
+    grid-template-columns: 70px 1fr 260px;
+    width: 960px;
+    min-height: 680px;
+    margin: 40px auto;
+    background: #faf4eb;
+}
+
+nav {
+    border-right: 1px solid #ddd5c8;
+}
+
+aside {
+    background: #fffdf8;
+}
+
+main {
+    padding: 20px 30px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.livre-en-cours {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.livre-en-cours img {
+    width: 200px;
+    height: 310px;
+    object-fit: cover;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    color: #222;
+}
+
+h1, h2 {
+    font-family: 'Lora', serif;
+    font-weight: 400;
+}
+
+a {
+    color: #222;
+    text-decoration: none;
+}
+
+.livre-en-cours img {
+    border-radius: 4px;
+    box-shadow: 0 10px 20px rgba (0, 0, 0.25);
+}
+
+button {
+    font-family: inherit;
+    padding: 8px 16px;
+    background: white;
+    border: 1px solid #222;
+    border-bottom-width: 3px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input {
+    font-family: inherit;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #bbb;
+    padding: 6px 0;
+}
+
+.autrice {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.livre-en-cours .autrice img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    box-shadow: none;
+}
+
+.note {
+    margin-left: auto;
+}
+
+.resume {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.top-picks {
+    margin-top: 30px;
+}
+
+.rangee {
+    display: flex;
+    gap: 20px;
+}
+
+.livre {
+    width: 125px;
+}
+
+.livre img {
+    width: 125px;
+    height: 188px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.livre img:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
+}
+
+.livre h3 {
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    font-size: 14px;
+    margin: 8px 0 2px;
+}
+
+.livre p {
+    margin: 0;
+    font-size: 12px;
+    color: #777;
+    white-space: nowrap;
+}
+
+aside { padding: 20px; }
+
+.calendrier {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.mois {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    justify-items: center;
+    row-gap: 6px;
+    margin-top: 10px;
+}
+
+.semaine { font-size: 9px }
+
+.calendrier button {
+    border: none;
+    background: none;
+    padding: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+}
+
+.calendrier button.lu {
+    background: #c8643c;
+    color: white;
+}
+
+.groupe {
+    display: flex;
+    gap: 10px;
+    font-size: 11px;
+}
+
+.groupe > img {
+    width: 80px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.groupe h3 {
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    font-size: 13px;
+    margin: 0;
+}
+
+.groupe p { margin: 4px 0; }
+
+.petit {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+}
+
+.petit img {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.petit span {
+    margin-left: auto;   /* pousse les pages à droite */
+    color: #777;
+}
+
+.barre {
+    height: 3px;
+    background: #ddd;
+}
+
+.barre div {
+    height: 100%;
+    background: #222;
+    animation: remplir 1.5s ease-out;
+    transition: width 0.6s;
+}
+
+@keyframes remplir {
+    from { width: 0; }
+}
+
+nav {
+    display: flex;
+    flex-direction: column;  /* les uns sous les autres */
+    align-items: center;
+    gap: 24px;
+    padding: 20px 0;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: #999;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border-right: 3px solid transparent;
+    transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+    color: #222;
+    transform: scale(1.15);
+}
+
+nav a.actif {
+    color: #222;
+    border-right-color: #222;  /* le petit trait noir */
+}
+
+nav svg {
+    width: 20px;
+    height: 20px;
+}
+
+nav .aide {
+    margin-top: auto;  /* tout en bas */
+}
+
+.cloche {
+    position: relative;   /* repère pour le point rouge */
+    width: 24px;
+}
+
+.cloche::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #e5534b;
+}
+
+.cloche:hover svg {
+    animation: sonner 0.6s;
+}
+
+@keyframes sonner {
+    25% { transform: rotate(15deg); }
+    50% { transform: rotate(-12deg); }
+    75% { transform: rotate(6deg); }
+}
